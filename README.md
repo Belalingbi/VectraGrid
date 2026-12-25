@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="frontend/public/assets/logo-hero.jpeg" alt="VectraGrid — Cybersecurity, Networks & AI (by CyberAnonymat)" width="680" />
+</p>
+
 # VectraGrid — by CyberAnonymat
 
 **Universal, Security-Hardened Learning Platform for Cybersecurity, Networks & Telecommunications, and Artificial Intelligence.**

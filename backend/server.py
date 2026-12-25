@@ -1585,13 +1585,18 @@ class VectraGridHandler(BaseHTTPRequestHandler):
             target = FRONTEND_ROOT / "index.html"
         else:
             candidate = (FRONTEND_ROOT / rel).resolve()
+            public_root = (FRONTEND_ROOT / "public").resolve()
+            public_candidate = (public_root / rel).resolve()
             try:
                 candidate.relative_to(FRONTEND_ROOT)
+                public_candidate.relative_to(public_root)
             except ValueError:
                 self._send_error_json("Forbidden path.", 403, "PATH_TRAVERSAL_BLOCKED")
                 return
             if candidate.is_file() and candidate.suffix.lower() in ALLOWED_STATIC_EXTS:
                 target = candidate
+            elif public_candidate.is_file() and public_candidate.suffix.lower() in ALLOWED_STATIC_EXTS:
+                target = public_candidate
             elif "." not in Path(rel).name:
                 target = FRONTEND_ROOT / "index.html"
             else:

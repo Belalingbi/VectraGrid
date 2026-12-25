@@ -99,6 +99,13 @@ class VectraGridSecurityAndPlatformTests(unittest.TestCase):
             status, _, _ = self._request("GET", bad_path)
             self.assertIn(status, (403, 404))
 
+    def test_static_logo_assets_served(self) -> None:
+        for asset_path in ("/assets/logo-hero.jpeg", "/assets/vectragrid-icon.svg"):
+            url = f"{self._base}{asset_path}"
+            with urllib.request.urlopen(url, timeout=5) as resp:
+                self.assertEqual(resp.status, 200)
+                self.assertGreater(len(resp.read()), 100)
+
     def test_csrf_cross_origin_and_cookie_header_blocked(self) -> None:
         status, _, data = self._request(
             "POST",
