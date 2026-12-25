@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="VectraGrid by CyberAnonymat — Universal hardened learning platform for Cybersecurity, Networks & Telecommunications, and Artificial Intelligence." />
+  <meta name="theme-color" content="#0D1117" />
+  <title>VectraGrid — Cybersecurity · Networks · AI (by CyberAnonymat)</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/vectragrid-icon.svg" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="vg-bg-grid" aria-hidden="true"></div>
+
+  <header class="vg-topbar">
+    <button type="button" class="vg-brand" data-nav="home" aria-label="VectraGrid Home">
+      <img src="/assets/vectragrid-icon.svg" alt="" class="vg-brand-icon" width="34" height="34" />
+      <span class="vg-brand-text">
+        <span class="vg-brand-name">VECTRA<span>GRID</span></span>
+        <span class="vg-brand-sub">BY CYBERANONYMAT</span>
+      </span>
+    </button>
+
+    <nav class="vg-nav" id="vg-nav" aria-label="Navigation"></nav>
+
+    <div class="vg-topbar-actions">
+      <button type="button" id="lang-toggle" class="vg-btn vg-btn-ghost vg-btn-sm" title="Switch language">FR / EN</button>
+      <div id="auth-chip"></div>
+    </div>
+  </header>
+
+  <main id="vg-main" class="vg-main" tabindex="-1"></main>
+
+  <footer class="vg-footer">
+    <div class="vg-footer-inner">
+      <div class="vg-footer-brand">
+        <img src="/assets/vectragrid-icon.svg" alt="" width="24" height="24" />
+        <span><strong>VectraGrid</strong> — Powered by <strong>CyberAnonymat</strong> (Belalingbi Steve)</span>
+      </div>
+      <div class="vg-footer-links">
+        <a href="https://github.com/Belalingbi/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.youtube.com/@CyberAnonymat" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="/openapi.json" target="_blank" rel="noopener noreferrer">OpenAPI</a>
+      </div>
+    </div>
+    <p class="vg-footer-note" id="vg-footer-note"></p>
+  </footer>
+
+  <div id="vg-toast" class="vg-toast" role="status" aria-live="polite"></div>
+  <div id="vg-modal-root" hidden></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

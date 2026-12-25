@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" fill="none" role="img" aria-label="VectraGrid Monochrome Seal">
+  <g transform="translate(4, 4) scale(0.625)" stroke="#111827" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 10 L108 35 V72 M108 82 L108 93 L64 118 L20 93 V46 M20 38 L20 35 L52 17" stroke-width="4"/>
+    <path d="M27 42 L43 42 L64 89 L85 42 L101 42 L64 103 Z" stroke-width="2.5"/>
+    <path d="M40 54 Q64 33 88 54 Q64 75 40 54 Z" stroke-width="2.8"/>
+    <circle cx="64" cy="54" r="10" stroke-width="2.2"/>
+    <circle cx="64" cy="54" r="4" fill="#111827"/>
+    <circle cx="64" cy="10" r="3" fill="#111827"/>
+    <circle cx="64" cy="118" r="3" fill="#111827"/>
+  </g>
+  <text x="94" y="45" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="30" font-weight="800" letter-spacing="3" fill="#111827">VECTRAGRID</text>
+  <text x="95" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2.2" fill="#374151">CERTIFIED BY CYBERANONYMAT</text>
+</svg>

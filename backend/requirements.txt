@@ -1,0 +1,9 @@
+# VectraGrid runs with ZERO external Python dependencies out of the box (Python 3.11+ stdlib).
+# Optional packages below are for production PostgreSQL / Redis / ASGI deployments:
+#
+# fastapi>=0.115.0
+# uvicorn[standard]>=0.32.0
+# pydantic>=2.9.0
+# psycopg[binary]>=3.2.0
+# redis>=5.2.0
+# pytest>=8.3.0
